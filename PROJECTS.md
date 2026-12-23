@@ -61,10 +61,10 @@ Updated November 18, 2026. This catalog brings together project work identified 
 
 ### Central Utah Concrete Cutting
 
-- **Purpose:** develop an interactive service-business website proposal.
-- **Work:** nine-page local draft, scroll-controlled concrete-cut introduction, dedicated service pages, FAQs, and a browser-only planner that can produce a downloadable project brief.
-- **Technology:** generated static HTML, CSS, and JavaScript.
-- **Status:** unpublished draft. Company details and original project content need confirmation; visual sign-off and production inquiry delivery remain unfinished. The planner does not submit or store customer information.
+- **Purpose:** help customers understand concrete cutting services and prepare information for a quote.
+- **Work:** responsive nine-page website preview, five illustrated service guides (wall sawing, core drilling, flat sawing, curb cutting, and pavement cutting), service-specific search metadata, FAQs, and a browser-only planner with a downloadable project brief.
+- **Technology:** static HTML, CSS, and JavaScript.
+- **Status (December 23, 2026):** private client-review version, not publicly launched. Company contact details, job photos, visual sign-off, and live inquiry delivery still need confirmation. The preview planner does not send customer information.
 
 ### Nielsen Contracting Google Business Profile
 
