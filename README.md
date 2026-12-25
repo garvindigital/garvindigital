@@ -6,6 +6,10 @@ I build websites, application prototypes, and practical digital tools through Ga
 
 **[Browse the full project catalog](PROJECTS.md)** · **[Explore digital products](DIGITAL-PRODUCTS.md)**
 
+**Featured project: [Central Utah Concrete Cutting](PROJECTS.md#central-utah-concrete-cutting)**
+
+Responsive website preview with five illustrated service guides, local search content, and an interactive planner that builds a downloadable quote brief without submitting customer information. Private client review; not yet launched.
+
 ## Websites
 
 | Project | Website | Portfolio |
@@ -29,7 +33,6 @@ I build websites, application prototypes, and practical digital tools through Ga
 
 ## Other project work
 
-- [Central Utah Concrete Cutting](PROJECTS.md#central-utah-concrete-cutting): responsive website preview with five illustrated service guides, local search content, and an interactive project planner. Private client review; not yet launched.
 - [Coursework](PROJECTS.md#coursework): Paradigm Pet Professionals, Utah state/city website, personal career portfolio, and version-control exercises.
 - [Digital products](DIGITAL-PRODUCTS.md): service-business pricing tools, wedding and household spreadsheets, document templates, and printable collections.
 - [Brand and character studies](PROJECTS.md#brand-and-character-studies): Garvin Digital identity work and personal animation/CAD experiments.
