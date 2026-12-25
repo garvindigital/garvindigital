@@ -6,6 +6,13 @@ Updated November 18, 2026. This catalog brings together project work identified 
 
 ## Websites and client work
 
+### Central Utah Concrete Cutting
+
+- **Purpose:** help customers understand concrete cutting services and prepare information for a quote.
+- **Work:** responsive website preview, five illustrated service guides (wall sawing, core drilling, flat sawing, curb cutting, and pavement cutting), service-specific search metadata, FAQs, and a browser-only planner with a downloadable project brief.
+- **Technology:** static HTML, CSS, and JavaScript.
+- **Status (December 23, 2026):** private client-review version, not publicly launched. Company contact details, job photos, visual sign-off, and live inquiry delivery still need confirmation. The preview planner does not send customer information.
+
 ### 5 Star Rental
 
 - **Purpose:** help customers explore rental equipment and contact the Richfield team.
@@ -58,13 +65,6 @@ Updated November 18, 2026. This catalog brings together project work identified 
 - **Technology:** HTML/CSS/JavaScript.
 - **Status:** website source is in a private repository; its hosted Workers address was reachable during this review. This does not establish a custom-domain launch or client acceptance.
 - **Link:** [Hosted website](https://tw-finish-carpentry.garvindigital.workers.dev/).
-
-### Central Utah Concrete Cutting
-
-- **Purpose:** help customers understand concrete cutting services and prepare information for a quote.
-- **Work:** responsive nine-page website preview, five illustrated service guides (wall sawing, core drilling, flat sawing, curb cutting, and pavement cutting), service-specific search metadata, FAQs, and a browser-only planner with a downloadable project brief.
-- **Technology:** static HTML, CSS, and JavaScript.
-- **Status (December 23, 2026):** private client-review version, not publicly launched. Company contact details, job photos, visual sign-off, and live inquiry delivery still need confirmation. The preview planner does not send customer information.
 
 ### Nielsen Contracting Google Business Profile
 
